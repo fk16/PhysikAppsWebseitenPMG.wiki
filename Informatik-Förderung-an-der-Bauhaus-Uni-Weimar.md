@@ -11,12 +11,13 @@ Kombinatorische Analyse von Problemen in der Informatik und Mathematik
 Eintwicklung eines eigenen Programms zur Visualisierung eines mathematischen Problems
 Rahmendaten:
 
-geeignet für Schülerinnen und Schüler der gymnasialen Oberstufe, die über den Unterricht hinaus gehendes Interesse an Mathematik und Informatik haben
+Geeignet für Schülerinnen und Schüler der gymnasialen Oberstufe, die über den Unterricht hinaus gehendes Interesse an Mathematik und Informatik haben
 Vorkenntnisse im Bereich Programmieren sind nicht notwendig, aber die Bereitschaft intensiv mitzuarbeiten und Fragen zu stellen
 die Seminarunterlagen werden den Teilnehmenden per E-Mail zugestellt
 die Teilnahme ist kostenfrei
-bitte melden Sie sich per Mail bei [andreas.jakoby[at]uni-weimar.de](javascript:linkTo_UnCryptMailto('ocknvq,cpftgcu0lcmqdaBwpk\/ygkoct0fg');) an
+bitte melden Sie sich per Mail bei andreas.jakoby "at" uni-weimar.de
 Zeitraum:
 
-der Unterricht findet mittwochs am späten Nachmittag nach Vereinbarung mit den Teilnehmenden statt, der genau Termin kann bei Andreas Jakoby erfragt werden: [andreas.jakoby[at]uni-weimar.de](javascript:linkTo_UnCryptMailto('ocknvq,cpftgcu0lcmqdaBwpk\/ygkoct0fg');)
-eine Einheit dauert etwa 1,5 Stunden
+Der Unterricht findet mittwochs am späten Nachmittag nach Vereinbarung mit den Teilnehmenden statt, der genau Termin kann bei Andreas Jakoby erfragt werden: andreas.jakoby "at" uni-weimar.de
+
+Eine Einheit dauert etwa 1,5 Stunden
