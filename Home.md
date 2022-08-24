@@ -1,2 +1,4 @@
-Welcome to the PhysikAppsWebseitenPMG wiki!
+Willkommen im PhysikAppsWebseitenPMG wiki!
+
+Alle Seiten findet man in der Seitenleiste.
 
